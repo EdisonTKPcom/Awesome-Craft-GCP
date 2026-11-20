@@ -1,0 +1,59 @@
+apache/beam	8722	4819	Apache-2.0	Java	2026-11-19	0
+aquasecurity/cloudsploit	3788	754	GPL-3.0	JavaScript	2026-09-22	0
+cloud-custodian/cloud-custodian	6114	1681	Apache-2.0	Python	2026-11-17	0
+dataform-co/dataform	998	209	Apache-2.0	TypeScript	2026-11-18	0
+firebase/firebase-tools	4489	1290	MIT	TypeScript	2026-11-19	0
+forseti-security/forseti-security	1268	277	Apache-2.0	Python	2023-06-05	1
+fsouza/fake-gcs-server	1498	294	BSD-2-Clause	Go	2026-09-09	0
+google-github-actions/auth	1421	308	Apache-2.0	TypeScript	2026-07-29	0
+google-github-actions/setup-gcloud	1919	532	Apache-2.0	TypeScript	2026-04-07	0
+google/adk-python	22276	4391	Apache-2.0	Python	2026-11-20	0
+google/go-containerregistry	4138	719	Apache-2.0	Go	2026-10-26	0
+googleapis/google-cloud-cpp	662	480	Apache-2.0	C++	2026-11-19	0
+googleapis/google-cloud-dotnet	1099	416	Apache-2.0	C#	2026-11-19	0
+googleapis/google-cloud-go	4554	1606	Apache-2.0	Go	2026-11-19	0
+googleapis/google-cloud-java	2111	1191	Apache-2.0	Java	2026-11-19	0
+googleapis/google-cloud-node	3213	729	Apache-2.0	TypeScript	2026-11-20	0
+googleapis/google-cloud-php	1182	466	Apache-2.0	PHP	2026-11-19	0
+googleapis/google-cloud-python	5420	1834	Apache-2.0	Python	2026-11-19	0
+googleapis/google-cloud-ruby	1428	583	Apache-2.0	Ruby	2026-11-18	0
+googleapis/mcp-toolbox	16913	1805	Apache-2.0	Go	2026-11-20	0
+googleapis/python-aiplatform	912	475	Apache-2.0	Python	2026-11-20	0
+GoogleCloudPlatform/bank-of-anthos	1476	905	Apache-2.0	Java	2026-09-18	0
+GoogleCloudPlatform/bigquery-utils	1317	336	Apache-2.0	Jupyter Notebook	2026-06-17	0
+GoogleCloudPlatform/buildpacks	1177	222	Apache-2.0	Go	2026-11-19	0
+GoogleCloudPlatform/cloud-builders	1467	616	Apache-2.0	Go	2026-11-05	0
+GoogleCloudPlatform/cloud-foundation-fabric	2143	1289	Apache-2.0	HCL	2026-11-19	0
+GoogleCloudPlatform/cloud-foundation-toolkit	1138	497	Apache-2.0	Go	2026-11-19	0
+GoogleCloudPlatform/cloud-run-samples	314	116	Apache-2.0	Shell	2026-04-20	0
+GoogleCloudPlatform/cloud-sql-proxy	1441	360	Apache-2.0	Go	2026-11-19	0
+GoogleCloudPlatform/functions-framework-go	527	62	Apache-2.0	Go	2025-05-21	0
+GoogleCloudPlatform/functions-framework-java	155	64	Apache-2.0	Java	2026-08-05	0
+GoogleCloudPlatform/functions-framework-nodejs	1388	183	Apache-2.0	TypeScript	2026-06-29	0
+GoogleCloudPlatform/functions-framework-python	974	130	Apache-2.0	Python	2026-07-16	0
+GoogleCloudPlatform/gcsfuse	2321	517	Apache-2.0	Go	2026-11-19	0
+GoogleCloudPlatform/generative-ai	17962	4530	Apache-2.0	Jupyter Notebook	2026-11-18	0
+GoogleCloudPlatform/golang-samples	4666	1890	Apache-2.0	Go	2026-11-19	0
+GoogleCloudPlatform/gsutil	918	338	Apache-2.0	Python	2026-10-21	0
+GoogleCloudPlatform/java-docs-samples	1906	2874	Apache-2.0	Java	2026-11-19	0
+GoogleCloudPlatform/k8s-config-connector	1095	413	Apache-2.0	Go	2026-11-20	0
+GoogleCloudPlatform/microservices-demo	21206	10701	Apache-2.0	Go	2026-10-27	0
+GoogleCloudPlatform/nodejs-docs-samples	2996	2029	Apache-2.0	JavaScript	2026-11-19	0
+GoogleCloudPlatform/python-docs-samples	8170	6735	Apache-2.0	Jupyter Notebook	2026-11-18	0
+GoogleCloudPlatform/terraformer	14539	1835	Apache-2.0	Go	2026-03-16	1
+GoogleCloudPlatform/training-data-analyst	8681	6067	Apache-2.0	Jupyter Notebook	2026-11-13	0
+GoogleCloudPlatform/vertex-ai-samples	801	325	Apache-2.0	Jupyter Notebook	2026-11-19	0
+GoogleContainerTools/container-structure-test	2504	215	Apache-2.0	Go	2026-04-15	0
+GoogleContainerTools/distroless	23288	1445	Apache-2.0	Starlark	2026-11-19	0
+GoogleContainerTools/kaniko	15745	1523	Apache-2.0	Go	2025-06-03	1
+GoogleContainerTools/skaffold	15916	1711	Apache-2.0	Go	2026-11-16	0
+hashicorp/terraform-provider-google	2675	1916	MPL-2.0	Go	2026-11-20	0
+infracost/infracost	12624	703	Apache-2.0	Go	2026-11-13	0
+knative/serving	6133	1250	Apache-2.0	Go	2026-11-20	0
+ko-build/ko	8590	456	Apache-2.0	Go	2026-10-09	0
+nccgroup/ScoutSuite	7881	1239	GPL-2.0	Python	2024-05-10	0
+prowler-cloud/prowler	15290	2512	Apache-2.0	Python	2026-11-19	0
+pulumi/pulumi-gcp	218	72	Apache-2.0	Go	2026-11-19	0
+RhinoSecurityLabs/GCPBucketBrute	575	91	BSD-3-Clause	Python	2023-05-26	0
+tailwarden/komiser	4151	451	NOASSERTION	Go	2026-09-10	0
+terraform-google-modules/terraform-google-project-factory	971	590	Apache-2.0	HCL	2026-09-30	0
